@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # heritage_tn
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# heritageTN
+An LLM Powered Heritage Discover System in TamilNadu
+>>>>>>> 4e7d048c986a7e82d15351b9a4875b96e7ad0851
